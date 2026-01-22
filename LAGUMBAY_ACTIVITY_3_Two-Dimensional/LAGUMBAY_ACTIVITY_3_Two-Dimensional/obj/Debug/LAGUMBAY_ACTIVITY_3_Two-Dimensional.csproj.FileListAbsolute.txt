@@ -1,0 +1,8 @@
+C:\Users\ACT-STUDENT\Desktop\LAGUMBAY_ACTIVITY_3_Two-Dimensional\LAGUMBAY_ACTIVITY_3_Two-Dimensional\bin\Debug\LAGUMBAY_ACTIVITY_3_Two-Dimensional.exe.config
+C:\Users\ACT-STUDENT\Desktop\LAGUMBAY_ACTIVITY_3_Two-Dimensional\LAGUMBAY_ACTIVITY_3_Two-Dimensional\bin\Debug\LAGUMBAY_ACTIVITY_3_Two-Dimensional.exe
+C:\Users\ACT-STUDENT\Desktop\LAGUMBAY_ACTIVITY_3_Two-Dimensional\LAGUMBAY_ACTIVITY_3_Two-Dimensional\bin\Debug\LAGUMBAY_ACTIVITY_3_Two-Dimensional.pdb
+C:\Users\ACT-STUDENT\Desktop\LAGUMBAY_ACTIVITY_3_Two-Dimensional\LAGUMBAY_ACTIVITY_3_Two-Dimensional\obj\Debug\LAGUMBAY_ACTIVITY_3_Two-Dimensional.csproj.AssemblyReference.cache
+C:\Users\ACT-STUDENT\Desktop\LAGUMBAY_ACTIVITY_3_Two-Dimensional\LAGUMBAY_ACTIVITY_3_Two-Dimensional\obj\Debug\LAGUMBAY_ACTIVITY_3_Two-Dimensional.csproj.CoreCompileInputs.cache
+C:\Users\ACT-STUDENT\Desktop\LAGUMBAY_ACTIVITY_3_Two-Dimensional\LAGUMBAY_ACTIVITY_3_Two-Dimensional\obj\Debug\LAGUMBAY_ACTIVITY_3_Two-Dimensional.exe
+C:\Users\ACT-STUDENT\Desktop\LAGUMBAY_ACTIVITY_3_Two-Dimensional\LAGUMBAY_ACTIVITY_3_Two-Dimensional\obj\Debug\LAGUMBAY_ACTIVITY_3_Two-Dimensional.pdb
+C:\Users\ACT-STUDENT\Desktop\LAGUMBAY_ACTIVITY_3_Two-Dimensional\LAGUMBAY_ACTIVITY_3_Two-Dimensional\obj\Debug\LAGUMBAY_ACTIVITY_3_Two-Dimensional.exe.config
